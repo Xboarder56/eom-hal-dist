@@ -1,18 +1,18 @@
 {
-  "version": "2.4.1+xb.1.idf61",
-  "tag": "v2.4.1+xb.1.idf61",
+  "version": "2.4.1+xb.2.idf61",
+  "tag": "v2.4.1+xb.2.idf61",
   "dist_branch": "idf-6.1",
-  "built_at": "2026-12-07T17:21:40Z",
+  "built_at": "2026-12-07T18:52:57Z",
   "source": {
     "repo": "Xboarder56/eom-hal (private)",
-    "commit": "d8f025d9e66d761ebc21f6d1ccb2bcf1adba8729"
+    "commit": "b60c096c183e3cff73acd45d17a1c8ffec9d1acc"
   },
   "build": {
     "mode": "source build (new ADC and pulse-counter drivers); not bit-exact: there is no Maus-Tec IDF 6.1 library to compare against",
     "compiler": "xtensa-esp-elf-gcc (crosstool-NG esp-15.2.0_20251204) 15.2.0",
-    "esp_idf": "6.1.0",
-    "platform": "espressif32 @ 8.0.0",
-    "sdkconfig_sha256": "d76ede730e9445c4128e13d9514644aea05ebf0c147a114558decc6a666512e0",
+    "esp_idf": "6.1.1",
+    "platform": "espressif32 @ 9.0.0",
+    "sdkconfig_sha256": "d2975543c976e4c571abc7ea419004d3d6344224a341c8817daa40f272d46343",
     "freertos_hz": 100,
     "objects": [
       "accessory_port.o",
@@ -30,7 +30,7 @@
     ]
   },
   "files": {
-    "libeom-hal.a": "ee14040dcea188e1d1eb40cd6fd1380a89c740665a9923083f8ec4871ca1048a",
+    "libeom-hal.a": "4896099a0ec7c16a24f9c8feb18322f127eb0322c493decb3f8abcd1ed08fd00",
     "eom-hal.h": "53dc22a0241bf5fd1c3215894a6b85f5f7d01887057fb01209c1b5105cb4b5dd",
     "eom-hal-strings.h": "db9d43ab3f93f8b8b94e2ab0655dae85b5d892a7721d1130df5d9f4fe8598eb7"
   },
