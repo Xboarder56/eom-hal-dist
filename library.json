@@ -1,13 +1,10 @@
 {
   "name": "eom-hal-dist",
-  "description": "Maus-Tec Electronics Edge-o-Matic 3000 Hardware Abstraction Layer provides an interface to low-level hardware control",
-  "version": "2.5.0",
+  "description": "Edge-o-Matic 3000 hardware abstraction layer (EOM-HAL) for ESP-IDF 6.1, built from the Xboarder56/eom-hal sources. Drop-in for Maus-Tec's eom-hal-dist.",
+  "version": "2.4.1+xb.1.idf61",
   "repository": {
     "type": "git",
-    "url": "https://github.com/maustec/eom-hal-dist"
-  },
-  "dependencies": {
-    "EEOPROM": "*"
+    "url": "https://github.com/Xboarder56/eom-hal-dist"
   },
   "build": {
     "flags": [

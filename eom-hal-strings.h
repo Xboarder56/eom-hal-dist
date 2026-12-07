@@ -26,6 +26,8 @@ static const char *eom_hal_hardware_type_str[] = {
 
 /**
  * Automatically generated string value array for the eom_hal_button enum.
+ * The enum values are explicit ((1 << 0), (1 << 1), (1 << 2), (1 << 3)); this table is indexed by
+ * declaration order (for bit flags, the bit position), not by value.
  */
 static const char *eom_hal_button_str[] = {
     "EOM_HAL_BUTTON_BACK",
@@ -38,14 +40,9 @@ static const char *eom_hal_button_str[] = {
  * Automatically generated string value array for the eom_hal_button_event enum.
  */
 static const char *eom_hal_button_event_str[] = {
-    "typedef",
-    "typedef",
-    "eom_hal_err_t",
-    "uint8_t",
-    "struct",
-    "uint8_t",
-    "uint8_t",
-    "uint8_t",
+    "EOM_HAL_BUTTON_PRESS",
+    "EOM_HAL_BUTTON_HOLD",
+    "EOM_HAL_BUTTON_DOWN",
 };
 
 /**
