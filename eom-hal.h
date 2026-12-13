@@ -26,6 +26,10 @@
 #define EOM_DISPLAY_HEIGHT 64
 
 #define EOM_HAL_PRESSURE_MAX 0x0FFF // 12 bits ADC reading
+// Returned by eom_hal_get_pressure_reading() instead of a reading when the ADC took no sample
+// (IDF 5/6 builds only; the IDF 4.4 build never returns it). Above EOM_HAL_PRESSURE_MAX, so a
+// caller can tell a sensor fault from a real pressure; treat it as "no reading", never as data.
+#define EOM_HAL_PRESSURE_FAULT 0xFFFF
 
 //=== Housekeeping
 

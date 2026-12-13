@@ -1,11 +1,11 @@
 {
-  "version": "2.4.1+xb.2.idf61",
-  "tag": "v2.4.1+xb.2.idf61",
+  "version": "2.4.1+xb.3.idf61",
+  "tag": "v2.4.1+xb.3.idf61",
   "dist_branch": "idf-6.1",
-  "built_at": "2026-12-07T18:52:57Z",
+  "built_at": "2026-12-13T14:59:09Z",
   "source": {
     "repo": "Xboarder56/eom-hal (private)",
-    "commit": "b60c096c183e3cff73acd45d17a1c8ffec9d1acc"
+    "commit": "c8f53ed4e50b003df15fe76db03fbe27cbce6ffd"
   },
   "build": {
     "mode": "source build (new ADC and pulse-counter drivers); not bit-exact: there is no Maus-Tec IDF 6.1 library to compare against",
@@ -30,8 +30,8 @@
     ]
   },
   "files": {
-    "libeom-hal.a": "4896099a0ec7c16a24f9c8feb18322f127eb0322c493decb3f8abcd1ed08fd00",
-    "eom-hal.h": "53dc22a0241bf5fd1c3215894a6b85f5f7d01887057fb01209c1b5105cb4b5dd",
+    "libeom-hal.a": "af8613b88de0b532c401f05af1888d48f762a2be73ca40eb93593707aa5d9833",
+    "eom-hal.h": "530aa3133afe9aeba79ef17359039c46ecea66ff6aa0e87fb070c3612d67a2bb",
     "eom-hal-strings.h": "db9d43ab3f93f8b8b94e2ab0655dae85b5d892a7721d1130df5d9f4fe8598eb7"
   },
   "checks": {

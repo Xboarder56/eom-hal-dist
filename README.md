@@ -4,7 +4,7 @@ Precompiled Edge-o-Matic 3000 hardware abstraction layer for the firmware's `lib
 submodule. Builds are made from the `Xboarder56/eom-hal` sources (private) by its release
 workflow, and each one is checked before it is published here.
 
-This build: **2.4.1+xb.2.idf61** (branch `idf-6.1`, ESP-IDF 6.1). See `BUILD.json` for the source
+This build: **2.4.1+xb.3.idf61** (branch `idf-6.1`, ESP-IDF 6.1). See `BUILD.json` for the source
 commit, compiler, flags, file hashes and checks.
 
 ## Checks
